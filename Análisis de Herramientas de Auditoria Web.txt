@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Herramientas de Auditoría Web</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        h1 { color: var(--primary-color); border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; }
+        h2 { color: var(--primary-color); margin-top: 30px; }
+        
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover { border-left: 5px solid var(--accent-color); }
+
+        a { color: var(--accent-color); text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 10px; }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .metric-box {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Análisis de Herramientas de Auditoría Web</h1>
+
+    <section>
+        <h2>¿Qué es una auditoría web?</h2>
+        <p>Una auditoría web es un proceso de evaluación y análisis exhaustivo de un sitio web para identificar problemas y oportunidades de mejora en aspectos como usabilidad, diseño, SEO y ciberseguridad. El objetivo es mejorar la experiencia del usuario, aumentar la visibilidad en los motores de búsqueda y asegurar la protección de la información y datos del sitio.</p>
+        <p><a href="https://www.linkedin.com/pulse/qu%C3%A9-es-una-auditor%C3%ADa-web-jos%C3%A9-luis-garc%C3%ADa-morato-polo" target="_blank">Fuente: LinkedIn - Auditoría Web</a></p>
+    </section>
+
+    <div class="card">
+        <h3>Áreas clave</h3>
+        <p>La usabilidad es la facilidad y comodidad con la que los usuarios navegan por nuestra web. Una auditoría ayuda a detectar enlaces rotos, ralentizaciones y menús poco claros. La velocidad de carga es el pilar fundamental; si es lenta, el usuario abandonará el sitio antes de ver el contenido.</p>
+        <a href="https://www.inboundcycle.com/diccionario-marketing-online/auditoria-pagina-web" target="_blank">Leer más en InboundCycle</a>
+    </div>
+
+    <div class="card">
+        <h3>Beneficios</h3>
+        <p>Las herramientas de auditoría SEO analizan etiquetas HTML críticas como títulos, meta descripciones, canonical, hreflang, y encabezados h1-h6, ofreciendo un informe completo del estado técnico y un desglose detallado página por página.</p>
+        <a href="https://seranking.com/es/website-audit.html" target="_blank">Fuente: SE Ranking</a>
+    </div>
+
+    <h2>Proceso Típico y Herramientas</h2>
+    <p>Para realizar una auditoría técnica, estas son 8 herramientas fundamentales:</p>
+    <ul>
+        <li>• Google PageSpeed</li>
+        <li>• Google Analytics</li>
+        <li>• Google Search Console</li>
+        <li>• Site Audit de Ahrefs</li>
+        <li>• Pingdom</li>
+        <li>• Netpeak Spider</li>
+        <li>• SE Ranking</li>
+        <li>• Semrush Site Audit</li>
+    </ul>
+    <a href="https://www.crehana.com/blog/transformacion-digital/auditoria-web/" target="_blank">Referencia: Crehana</a>
+
+    <section>
+        <h2>¿Qué es Google Lighthouse?</h2>
+        <p>Es una herramienta gratuita y de código abierto que analiza el rendimiento, la accesibilidad, las mejores prácticas SEO y las PWA. Genera un informe detallado con recomendaciones específicas para optimizar el sitio.</p>
+        
+        <h3>Métricas de rendimiento</h3>
+        <div class="metrics-grid">
+            <div class="metric-box">FCP (First Contentful Paint)</div>
+            <div class="metric-box">TBT (Total Blocking Time)</div>
+            <div class="metric-box">Speed Index</div>
+            <div class="metric-box">LCP (Largest Contentful Paint)</div>
+            <div class="metric-box">CLS (Cumulative Layout Shift)</div>
+        </div>
+        <p style="margin-top: 20px;"><a href="https://profile.es/blog/google-lighthouse-guia-completa/" target="_blank">Guía completa: Profile.es</a></p>
+    </section>
+</div>
+
+</body>
+</html>
